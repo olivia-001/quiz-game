@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quiz Challenge</h1>
+            <p>Test your knowledge with these questions!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="info-box">
+                <h2>Score</h2>
+                <p id="score">0</p>
+            </div>
+            <div class="info-box">
+                <h2>Question</h2>
+                <p id="question-count">1/10</p>
+            </div>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <div class="quiz-container">
+            <div class="question" id="question">
+                <!-- Question will be inserted by JavaScript -->
+            </div>
+            <div class="answers" id="answers">
+                <!-- Answers will be inserted by JavaScript -->
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="next-btn" class="hidden">Next Question</button>
+            <button id="restart-btn" class="hidden">Play Again</button>
+        </div>
+
+        <div class="results hidden" id="results">
+            <h2>Quiz Completed!</h2>
+            <p>Your final score: <span id="final-score">0</span>/<span id="total-questions">10</span></p>
+            <div class="score-message" id="score-message"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
